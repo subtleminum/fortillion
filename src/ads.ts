@@ -9,10 +9,16 @@ const SLOT = (import.meta.env.VITE_ADSENSE_SLOT as string | undefined)?.trim() |
 
 declare global { interface Window { adsbygoogle?: unknown[] } }
 
+// The start screen banner is off by default: AdSense rejects ads on screens
+// that are mostly navigation. Ads run on the content pages instead (see
+// scripts/build_pages.mjs). VITE_HOME_AD=1 turns the start-screen banner back on.
+const HOME_AD = (import.meta.env.VITE_HOME_AD as string | undefined)?.trim() === "1";
+
 export function startAds(): void {
   const box = document.getElementById("ad");
   if (!box) return;
   const preview = new URLSearchParams(location.search).has("adpreview");
+  if (!HOME_AD && !preview) return;
   const ready = /^ca-pub-\d+$/.test(CLIENT) && /^\d+$/.test(SLOT);
   if (!ready && !preview) return;
   box.hidden = false;

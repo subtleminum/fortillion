@@ -100,6 +100,9 @@ html, body {
 .ad-dummy::after { content: "Ad banner goes here"; }
 @media (max-width: 520px) { .ad { width: min(calc(100% - 32px), 320px); } .ad-fill { min-height: 100px; } }
 @media (max-height: 640px) { .ad { display: none; } }
+.site-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; margin-top: 14px; font-size: 18px; font-weight: 700; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); }
+.site-links a { color: #fff; text-decoration: none; }
+.site-links a:hover { color: var(--yellow); }
 #app.leaving { opacity: 0; transform: translateY(-24px); pointer-events: none; }
 .title {
   margin: 0 0 4px;
