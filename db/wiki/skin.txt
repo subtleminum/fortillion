@@ -127,7 +127,6 @@ Armored Batman Zero
 Art the Clown
 Artemis
 Ascendant Midas
-Ascendant Midas (TBD)
 Ash Williams
 Asmodeus
 Aspen
@@ -168,7 +167,6 @@ Bad Kit
 Ballerina Cappuccina
 Ballerina S23 Winterfest
 Ballistics Tech
-Ballistics Tech (Placeholder)
 Band Captain
 Band Pass
 Bandolette
@@ -193,9 +191,7 @@ Battalion Brawler (Chapter 4 - C Recruit)
 Battalion Brawler (Chapter 4 - D Recruit)
 Battalion Brawler (Chapter 4 - E Recruit)
 Battalion Brawler (Disguise Base Male)
-Battalion Brawler (Placeholder)
 Battalion Leader
-Battalion Leader (Placeholder)
 Battle Gamer Mae
 Battle Hound
 Battle Rocker
@@ -402,7 +398,6 @@ Catwoman Comic Book Outfit
 Catwoman Zero
 Caution
 Cavalry Captain
-Cavalry Captain (Placeholder)
 CeeCee
 Celeste
 Cell
@@ -603,7 +598,6 @@ Dagobah Luke
 Dahlia
 Daigo
 Dalgona Destroyer
-Dalgona Destroyer (TBD)
 Dali
 Damon
 Danger Zone
@@ -646,7 +640,6 @@ Davy Jones
 Dawn
 Dazzle
 Ddakji Defender
-Ddakji Defender (TBD)
 Deadeye
 Deadfall
 Deadfire
@@ -798,7 +791,6 @@ Emma Frost
 Emmy Elite
 Emperor Palpatine
 Emperor Palpatine (HeroTransform Akita EP)
-Emperor Palpatine (TBD)
 Emperor Zurg
 Encore Commander
 End Zone
@@ -871,7 +863,6 @@ FFC Striker Sparkplug
 FFC TheGrefg
 Field Agent Kyra
 Field Commander
-Field Commander (Placeholder)
 Field Favorite
 Field Surgeon
 Finesse Finisher
@@ -907,7 +898,6 @@ Florin
 Flow
 Flutter
 Flying Stone Fighter
-Flying Stone Fighter (TBD)
 Flytrap
 FNCS 3:1 Champion
 FNCS Champion Seeker
@@ -933,7 +923,6 @@ Fresh Aura
 Frieza
 Frigid Foregoer
 Front Man
-Front Man (TBD)
 Frontier
 Frontrunner
 Frost Broker
@@ -1031,7 +1020,6 @@ Games Guard Manager
 Games Guard Soldier
 Games Guard Worker
 Games Manager
-Games Manager (TBD)
 Gamora
 Gan
 Garog
@@ -1044,7 +1032,6 @@ Genji
 Genos
 Geometrik
 Geralt of Rivia
-Ghost (TBD)
 GHOST Beach Brawler
 GHOST Enforcer
 Ghost Face
@@ -1067,7 +1054,6 @@ Gingerbread Raider
 Glacial Dummy
 Glam Gunner
 Glass Bridge Survivor
-Glass Bridge Survivor (TBD)
 Glimmer
 Glitch
 Globe Shaker
@@ -1090,7 +1076,6 @@ Golden Rumi
 Golden Zoey
 Goldie
 Gong-gi Great
-Gong-gi Great (TBD)
 Grace Ashcroft
 Grace Crowne
 Grave
@@ -1101,7 +1086,6 @@ Green Arrow
 Green Goblin
 Green Jade
 Green Light Guardian
-Green Light Guardian (TBD)
 Green Ranger
 Green Roots Billie
 Greta Grim
@@ -1115,7 +1099,6 @@ Grind
 Grisabelle
 Grit
 Groot
-Grotto (TBD)
 Growler
 Grriz
 Guaco
@@ -1248,7 +1231,6 @@ Huggy Wuggy
 Hugo
 Hulk
 Human Bill
-Human Bill (TBD)
 Hunter
 Huntmaster Saber
 Huntress
@@ -1280,13 +1262,10 @@ Imagined Order Hush
 Imani
 Impact
 Imperial Stormtrooper
-Imperial Stormtrooper (TBD)
 Incinerator Kuno
 Indiana Jones
-Indiana Jones (TBD)
 Indigo Kuno
 Infantry Commander
-Infantry Commander (Placeholder)
 Inferno
 Inferno Skeleton Balvin
 Infiltrator
@@ -1339,7 +1318,6 @@ Jawbreaker
 Jax
 Jax Spade
 Jegi Juggler
-Jegi Juggler (TBD)
 Jella
 Jellie
 Jennifer Walters
@@ -1368,8 +1346,6 @@ Jon Snow
 Jones Unchained
 Jonesy (Mole)
 Jonesy The First
-Jonesy The First (3l lod2)
-Jonesy The First (TBD)
 Jonesy The Secondst
 Joni the Red
 Joni the Scarlet
@@ -1438,7 +1414,6 @@ Kingston
 Kirk Hammett
 Kisuke Urahara
 Kit
-Kit (TBD)
 Kitana (MK3)
 Kitbash
 KizunaAI
@@ -1621,7 +1596,6 @@ Marauder
 Marauder Elite
 Marauder Heavy
 Marble Maven
-Marble Maven (TBD)
 Marceline
 Marco Reus
 Marcus Fenix
@@ -1837,7 +1811,6 @@ Mullet Marauder
 Munitions Expert
 Munitions Major
 Munitions Master
-Munitions Master (Placeholder)
 Murdoc
 Muse Maven
 Musha
@@ -1955,7 +1928,6 @@ Oscar
 Outcast
 Outfits
 Outlaw Midas
-Outlaw Midas (TBD)
 Overcut
 Overtaker
 P-1000
@@ -1994,13 +1966,11 @@ Peekaboo
 Peelosopher Bananocrates
 Peelverine
 Peely
-Peely (TBD)
 Peely Bone
 Peggy Hill
 Penalty Patroller
 Penny
 Pentathlon Perfector
-Pentathlon Perfector (TBD)
 Pepper Thorne
 Perfect Shadow
 Peri
@@ -2123,7 +2093,6 @@ Ramirez Redux
 Ramses
 Ranger
 Rap Boy
-Rap Boy (TBD)
 Rap Boy Reloaded
 Rap Princess Ice Spice
 Raphael
@@ -2231,13 +2200,11 @@ Recon Raider (Chapter 4 - B Recruit)
 Recon Raider (Chapter 4 - C Recruit)
 Recon Raider (Chapter 4 - D Recruit)
 Recon Raider (Chapter 4 - E Recruit)
-Recon Raider (Placeholder)
 Recon Ranger
 Recon Raptor
 Recon Scout
 Recon Specialist
 Recruit (Henchmen)
-Recruit (TBD)
 Recruit Adam
 Recruit Amy
 Recruit Banshee
@@ -2319,7 +2286,6 @@ Rift Knight Kieran
 Rift Strider Drift
 Rift Warden Stellan
 Riftreaver Drift
-Rig (TBD)
 Riley
 Ringmaster Scarr
 Rio Grande
@@ -2447,7 +2413,6 @@ Selene
 Semibot
 Sentinel
 Sentry Specialist
-Sentry Specialist (Placeholder)
 Serenade
 Serge
 Serpentbreaker Charlotte
@@ -2467,7 +2432,6 @@ Sgt. Sweeper
 Sgt. Winter
 SH4RK
 Shade
-Shadow (TBD)
 Shadow Archetype
 Shadow Ark
 SHADOW Beach Brawler
@@ -2487,7 +2451,6 @@ Shaman
 Shang-Chi
 Shanta
 Shaq (DJ Diesel)
-Shark (TBD)
 She-Ra
 She-Venom
 Shifu
@@ -2497,7 +2460,6 @@ Shinji
 Shiver
 Shogun
 Shogun X
-Shogun X (TBD)
 Shohei Ohtani
 Shore Leave
 Shot Caller
@@ -2515,7 +2477,6 @@ Sideline Commander
 Sidewinder
 Siege
 Siege Sergeant
-Siege Sergeant (Placeholder)
 Siena Nyte
 Sierra
 Sig
@@ -2669,7 +2630,6 @@ Springfielder Peely
 Spycatcher Siren
 Squad Leader
 Squad Leader (Chapter 3 Recruit)
-Squad Leader (Placeholder)
 Squadron Leader
 Squibbly
 Stadium Hero '92
@@ -2693,7 +2653,6 @@ Starwalker
 Stash'd
 Stealth Reflex
 Stealth Specialist
-Stealth Specialist (Placeholder)
 Stealthy Surveyor
 Steelsight
 Stella
@@ -2791,7 +2750,6 @@ Tactical Elite Wastelander
 Tactical Grunt Legionnaire
 Tactical Tek
 Tactical Tracker
-Tactical Tracker (Placeholder)
 Tactician
 Tactics Officer
 Tailor
@@ -2799,7 +2757,6 @@ Takara
 Takumi of the Tides
 Tango
 Tank Gunner
-Tank Gunner (Placeholder)
 Tarana
 Tarfful Team Leader
 Taro
@@ -2832,12 +2789,6 @@ Terns
 Terra
 Terrible Tornado
 Tess
-Test Athena Constructor F
-Test Athena Constructor M
-Test Athena Ninja F
-Test Athena Ninja M
-Test Athena Outlander F
-Test Athena Outlander M
 Tex Flamingo
 Thanos
 The Ace
@@ -2866,8 +2817,6 @@ The Finisher
 The Flash
 The Foundation
 The Foundation (Reforged)
-The Foundation (Reforged) (TBD)
-The Foundation (TBD)
 The General
 The Giant Chicken
 THE GOAT
@@ -2972,7 +2921,6 @@ Treasured Aura
 Trench Raider
 Trench Runner
 Trench Trawler
-Trespasser (TBD)
 Trespasser Defector
 Trespasser Elite
 Trey Specialist
@@ -2996,7 +2944,6 @@ Trunks
 Tsuki
 Tsuki 2.0
 Tug of War Titan
-Tug of War Titan (TBD)
 Tune Squad LeBron
 Tung Tung Tung Sahur
 Turanga Leela

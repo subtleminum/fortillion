@@ -13,7 +13,6 @@ Brutus' Minigun
 Burst AR
 Burst Assault Rifle
 Burst Pulse Rifle
-Ch7S1 Burst AR
 Chaos Exploder Rifle
 Chrome Assault Rifle
 Collateral Damage Assault Rifle
@@ -626,7 +625,6 @@ Lucille
 Melee Weapons
 Michelangelo's Nunchaku
 Ol' Chopper
-Pickaxe (Placeholder)
 Pickaxe
 Predator Claw
 Raphael's Sai
