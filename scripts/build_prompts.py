@@ -8,6 +8,8 @@ Format per file:
   +wiki: name[, name]     (optional) also accept every entry of db/wiki/<name>.txt
                           name^x takes only the entries starting with letter x
                           (a leading "The" is ignored), for "starts with" prompts
+                          name~word takes only the entries containing that whole
+                          word or phrase, for "with X in its name" prompts
 Shares are seed estimates of how many players give each answer (0..1).
 Wiki entries (pulled from the Fortnite wiki's category lists) that aren't on
 the hand-written list get WIKI_SHARE: valid but rare. The game matches them
@@ -38,11 +40,14 @@ if os.path.exists(os.path.join(wiki_dir, "_skip.txt")):
 def wiki(names):
     out = []
     for n in names:
-        n, _, letter = n.strip().partition("^")
-        for line in open(os.path.join(wiki_dir, n + ".txt"), encoding="utf-8"):
+        n, _, word = n.strip().partition("~")
+        n, _, letter = n.partition("^")
+        has_word = re.compile(r"\b" + re.escape(word.strip().lower()) + r"\b").search if word else None
+        for line in open(os.path.join(wiki_dir, n.strip() + ".txt"), encoding="utf-8"):
             line = line.strip()
             if not line: continue
             if letter and not key(line).startswith(letter.lower()): continue
+            if has_word and not has_word(line.lower()): continue
             out.append(line)
     return out
 
