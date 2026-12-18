@@ -1,0 +1,11 @@
+# AntiSlop (https://github.com/skew202/antislop): flags TODOs, stubs,
+# "for now" deferrals and hedging left behind by AI-written code.
+# Run: antislop --profile antislop-standard
+file_extensions = [".rs", ".ts", ".js", ".mjs", ".py", ".sh"]
+exclude = [
+    "node_modules/**",
+    "target/**",
+    "dist/**",
+    "db/**",
+    "public/**",
+]

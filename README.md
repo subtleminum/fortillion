@@ -2,8 +2,6 @@
 
 A once-a-day Fortnite trivia game in the browser. Seven prompts, 25 seconds each: give the rarest correct answer you can. The fewer players who name it, the higher you build.
 
-Development plan: https://claude.ai/artifact/Mo7dVrmXBLLwVa3y9jjWpi
-
 ## Stack
 
 | Part | Choice |
@@ -17,6 +15,8 @@ Development plan: https://claude.ai/artifact/Mo7dVrmXBLLwVa3y9jjWpi
 | Route | What it returns |
 | --- | --- |
 | `GET /api/today` | Today's day number, next reset time (00:00 UTC), prompts ready, players today |
+| `POST /api/run` | Starts or resumes today's run for this browser's player id and opens the next prompt |
+| `POST /api/answer` | Checks a guess, builds the tower and returns the result card |
 | `GET /api/health` | Runtime and database status |
 
 ## Setup
@@ -31,3 +31,4 @@ Development plan: https://claude.ai/artifact/Mo7dVrmXBLLwVa3y9jjWpi
 - Everything at once: `vercel dev`.
 - Or separately: `VERCEL_DEV_PORT=3101 DATABASE_URL=... cargo run --bin today`, then `API_PROXY=http://localhost:3101 npm run dev`.
 - Tests: `cargo test` and `npm run build`.
+- Slop check: `antislop --profile antislop-standard` (install with `cargo install antislop`). CI runs it on every push and pull request; config is in `antislop.toml` and `.antislop/profiles/`.
