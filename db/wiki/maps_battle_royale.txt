@@ -1,0 +1,20 @@
+Apollo
+Apollo/Maps
+Artemis
+Artemis/Maps
+Asteria
+Asteria/Maps
+Athena
+Athena/Maps
+Crossbones Isle
+Golden Coast
+Golden Coast/Maps
+Helios
+Helios/Maps
+Map Gallery
+Oninoshima
+Oninoshima/Maps
+Shattered Coast
+Shattered Coast/Maps
+Springfield Island
+Springfield Island/Maps

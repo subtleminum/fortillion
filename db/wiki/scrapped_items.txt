@@ -1,0 +1,155 @@
+(Proto) Belly Blaster Shotgun
+(Proto) Scattershot Crossbow
+Air Strike (Battle Royale)
+Air Strike Laser
+Ammo Pack
+Assault Rifle (Burst) PROJ
+Assault Rifle PROJ
+Assault Rifle/Tutorial
+Auto Sentry Turret
+Auto Shotty
+Backpack (Unused)
+BakedPotato Auto Shotgun
+BakedPotato Pump Shotgun
+Balloons WITH PHYSICS!
+Basic Spear
+Beam Zapotron
+Beehive Grenade
+Big Money
+Big Poppy
+Bolt-Action Sniper Rifle/Chapter 7
+Boom Box (Utility)/Unreleased
+Boommite
+Boomstick (Weapon)
+Bottle Rockets (Unused Battle Royale)
+Bouncing Stink Bomb
+Brrrrst
+Bullseye (Alpha)
+C4 (Unused)
+Ceiling Falling Trap
+Ch7S1 Burst AR
+Chain Grenade
+Chain Grenade Launcher
+Concussion Mine
+Cores
+CQB AR
+Creative Control Panel
+CT Port-A-Fort B
+Custom Smoke Grenade
+Diamond Heart's Enforcer AR/Hitscan
+Divine Plow Ruby
+Double D
+Dragon Drum Shotgun
+Drill Charge
+Dual Shot Glocks
+Dual Wrecker Revolvers
+Durr Burger Helmet
+Durrr-able Burger
+Durrr-able Fries
+Durrr-able Hot Sauce
+Durrr-able Shake
+Dynamite Launcher
+EMP Pistol
+Energy Crystals
+Exotic Slap Chug Jug
+Exotic Unstable Blink Pistol
+Exotic Unstable Blink Shotgun
+Exotic Unstable SMG
+Explosive Crossbow
+Firefly Launcher
+Firework Flare Gun (Unused)
+Fizz Mist Grenade
+Flag (Unused)
+FLAIR Strike
+Flamethrower
+Flare Gun/Spray Gun
+FN P90
+Gambler Shotgun
+Gatekeeper Revovler
+Glider Pack
+Golden Ticket
+Grapple
+Guided Missile Pack
+Hammercrush (Battle Royale)
+Hand Cannon/Bodyguard
+Harvesting Tool (Stat Debugger)
+Heavy Mortar
+HMG
+Honky Tonk Basher
+Ice Spice's Grappler/Unused
+Icy AR
+Infantry Rifle/Impostors
+Inky Grenade
+Inky Pistol
+InstaTower
+Intel Pack
+Jackalope
+Laser Guided Rocket Launcher
+Lawless Blink Shotgun
+Lawless Blizzard Barrel Shotgun
+Lawless Gambler Shotgun
+Lawless Gas-Action Sniper Rifle
+Lawless HopRock SMG/Chapter 7
+Lawless Night Falcon AR
+Lawless Refund Sniper
+Lawless Tracker Sniper
+Lawless Triad AR
+Lazing Device
+Light Machine Gun (Unused)
+M249 SAW
+M80 (Battle Royale)
+Medic Pack
+Meowidas' Heavy Assault Rifle
+Mimic (Item)
+Mimic Bomb
+MOAB
+Monsoon (Battle Royale)
+Nailer (Battle Royale)
+Pistol Plasma
+Pool Floaty
+Pop-up Grenade
+Popup Grenade
+Popup Grenade 2by2
+Port-A-Deathmatch
+Port-a-Fortress:B
+Powerup Minigun
+Precision Rifle
+Prickly Pear
+Ranger Assault Rifle/Collision
+Recon Grenade/Unreleased
+Remote Explosives/C4SOG
+Remote Explosives/Unreleased
+Revolver PROJ
+Rift Device
+Run N Gun
+Saddler
+Seven Cannon
+Seven Rifle
+Shield Potion/Remix
+Slow Grenade
+Small Shield Potion/Remix
+Small Slurp Juice
+SmokeCloud Gadget
+Space Pistol (Battle Royale)
+SpicyMist Grenade
+Submachine Gun/Chapter 7
+Super Shredder (Battle Royale)
+SuperCharged Smoke Grenade
+Supercharged Zapotron
+Supply Drop Signal
+Tactical Assault
+Tactical Slug Shotgun
+Telenade
+Teleporter Pad (Creative)
+TeslaTotem
+Test - AirStrike - Backpack
+Test - Detect Treasure - Backpack
+Test - Double Jump - Backpack
+Test - MissileBattery - Backpack
+The Clean Sweep
+The Mop Up
+Triple Tap (Battle Royale)
+Vacuum Grenade
+Veiled Tracker SMG
+Zap Zapp (Battle Royale)
+Zip Line!

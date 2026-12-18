@@ -37,14 +37,24 @@ skip = set()
 if os.path.exists(os.path.join(wiki_dir, "_skip.txt")):
     skip = {key(l) for l in open(os.path.join(wiki_dir, "_skip.txt"), encoding="utf-8") if l.strip()}
 
+JUNK = re.compile(r"/|full list of|\(ph\)|\bproj\b|redacted|^[?\s]*$|^(category|template):", re.I)
+SUFFIX = re.compile(r"\s*\((battle royale|car body|item|weapon|outfit|emote|pickaxe|glider|location|poi|og|reload|blitz|creative|lego|save the world)\)$", re.I)
+
+def clean(line):
+    """Wiki page titles carry subpage paths and disambiguation tags; drop the junk."""
+    line = line.strip()
+    if not line or JUNK.search(line): return ""
+    return SUFFIX.sub("", line).strip()
+
 def wiki(names):
     out = []
     for n in names:
         n, _, word = n.strip().partition("~")
         n, _, letter = n.partition("^")
         has_word = re.compile(r"\b" + re.escape(word.strip().lower()) + r"\b").search if word else None
-        for line in open(os.path.join(wiki_dir, n.strip() + ".txt"), encoding="utf-8"):
-            line = line.strip()
+        files = [n.strip()] + (["poi_extra"] if n.strip() == "locations_battle_royale" else [])  # newer POIs the wiki lacks
+        for line in (l for f in files for l in open(os.path.join(wiki_dir, f + ".txt"), encoding="utf-8")):
+            line = clean(line)
             if not line: continue
             if letter and not key(line).startswith(letter.lower()): continue
             if has_word and not has_word(line.lower()): continue

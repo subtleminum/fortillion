@@ -1,0 +1,29 @@
+Bubble Shield
+Burst AR
+Credits
+Drum Gun (Ballistic)
+Enforcer AR (Ballistic)
+Fire Grenade
+Flashbang (Ballistic)
+Frag Grenade (Ballistic)
+Frenzy Auto Shotgun (Ballistic)
+Hammer Pump Shotgun (Ballistic)
+Hand Cannon (Ballistic)
+Hyper SMG (Ballistic)
+Impulse Grenade (Ballistic)
+Instant Shield
+Machine Pistol (Ballistic)
+Med-Mist Smoke Grenade (Ballistic)
+Nemesis AR (Ballistic)
+Overdrive (Ballistic)
+Proximity Mine (Ballistic)
+Ranger Pistol (Ballistic)
+Reaper Sniper Rifle (Ballistic)
+Recon Grenade
+Rift Point Device
+Smoke Grenade (Ballistic)
+Sovereign Sniper
+Striker AR (Ballistic)
+The Wall
+Thunder Burst SMG (Ballistic)
+Veiled Precision SMG (Ballistic)

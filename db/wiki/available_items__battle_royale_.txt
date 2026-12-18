@@ -1,0 +1,127 @@
+9mm Baba Yaga
+Adventure Sprite
+Air Sprite/Chapter 7
+Ammo Box
+Ammunition
+Apple/Consumable Item
+Arc-Lightning Gun
+Aura Sprite
+Bandage
+Bank Shot Pistol
+Bars
+Batman Grapnel Gun/Chapter 7
+Batman Sprite
+Batman's Beach Buggy
+Boss Sprite
+Brick-A-Bunker
+Burnt Peanut
+Bush
+Caduceus Staff
+Catwoman's Rapid Fire SMG
+Chaos Exploder Rifle
+Chug Jug/Chapter 6
+Cluster Clinger
+Cozy Campfire (Battle Royale)
+Crash Pad Jr.
+Dark Voyager's Chaos Rifle
+Demon Sprite
+Dream Sprite
+Duck Sprite
+Enhanced 8-Bit Shotgun
+Extending Focus Shotgun
+Extraction Site Booster
+Fire Sprite
+Fishing Rod
+Fishy Sprite
+Flapjack Rifle
+Flopper
+Friend Zone Bubble
+Ghost Sprite
+Gilded Dragoon Shotgun
+Golden Apple
+Grandeur Trailsmasher
+Grim Sprite
+Guardian Shield (Item)
+Guzzle Juice
+Harley Quinn's Warforged AR
+Harpoon Gun
+Headhunter Gilded Dragoon Shotgun
+Heavy Impact Sniper Rifle
+Holo Twister Assault Rifle
+Ironmouse Sprite
+Jellyfish
+Job Boards
+John Wick Sprite
+Jonsey Sprite
+Keycards
+King Sprite
+Lancehead Pistol
+Lever Action Shotgun
+Limitless Seven Sliders
+Lootin' Llama Sprite
+Lucky Locator
+Maven Auto Shotgun
+Med Kit
+Mega Buster
+Mighty Impact Sniper Rifle
+Motorboat
+Mythic Goldfish
+Overdrive Grenade
+Overpowered Pump Shotgun
+Peeky Peely Sprite
+Pepper/Consumable Item
+Pocket Crash Pad Jr.
+Pocket Port-A-Cover
+Pocket Shockwave Grenade
+Pocket Spicy IceCream
+Poison Ivy's Ranger Pistol
+Pollo Sprite
+Portable Extractor
+Pro Fishing Rod
+Pulse Scanner
+Pump Shotgun/Spy Games
+Punk Sprite
+Quack Snacks
+Ranger Pistol
+Rapid Fire SMG
+Reacher Extending Shotgun
+Rift-To-Go
+Self-Revive Device
+Seven Sliders
+Seven Sprite
+Shield Bubble
+Shield Fish
+Shield Keg
+Shield Mushroom
+Shield Mushroom/Consumable Item
+Shield Potion
+Shock Rock
+Shock Rock/Foraged Item
+Shrub Bomb
+Slurp Barrel
+Slurp Tanker
+Slurpfish
+Small Fry
+Small Shield Potion
+Smoke Cloud
+Sonic's Power Sneakers
+Spider-Man's Web Shooters/Infinite
+Spire Rifle
+Sprite Dust
+Sprite Locator
+Striker Pump Shotgun
+Striker Sprite
+Surgical Burst Rifle
+Tetris Rift
+The Voidblade's Burst Rifle
+Unstable Element
+Upgrade Bench
+Vault Key
+Victory Crown
+Victory Motors Whiplash
+Vini Jr. Sprite
+Warforged Assault Rifle
+Water Sprite/Chapter 7
+Where We Droppin Pistol
+Wolfe's Maven Auto Shotgun
+Zero Point Sprite
