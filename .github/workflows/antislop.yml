@@ -1,0 +1,20 @@
+name: antislop
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  antislop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cargo/bin/antislop
+          key: antislop-0.3.0-${{ runner.os }}
+      - name: Install antislop
+        run: command -v antislop || cargo install antislop --version 0.3.0 --locked
+      - name: Scan for AI slop
+        run: antislop --profile antislop-standard

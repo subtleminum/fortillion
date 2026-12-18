@@ -28,7 +28,7 @@ pub struct PromptView {
     pub starts_in_ms: i64,
 }
 
-#[derive(Serialize)]
+#[derive(Serialize, sqlx::FromRow)]
 pub struct SlotResult {
     pub slot: i16,
     pub prompt: String,
@@ -238,8 +238,8 @@ pub async fn advance(pool: &PgPool, run: Uuid, open_next: bool) -> Result<RunSta
 }
 
 async fn results(tx: &mut Transaction<'_, Postgres>, run: Uuid, day: NaiveDate) -> Result<Vec<SlotResult>, sqlx::Error> {
-    let rows: Vec<(i16, String, String, Option<String>, Option<String>, i16)> = sqlx::query_as(
-        "SELECT ra.slot, p.text, p.icon, ra.raw_text, a.canonical, ra.height
+    sqlx::query_as(
+        "SELECT ra.slot, p.text AS prompt, p.icon, ra.raw_text AS typed, a.canonical AS answer, ra.height
          FROM run_answers ra
          JOIN prompts p ON p.day = $2 AND p.slot = ra.slot
          LEFT JOIN answers a ON a.id = ra.answer_id
@@ -249,11 +249,7 @@ async fn results(tx: &mut Transaction<'_, Postgres>, run: Uuid, day: NaiveDate) 
     .bind(run)
     .bind(day)
     .fetch_all(&mut **tx)
-    .await?;
-    Ok(rows
-        .into_iter()
-        .map(|(slot, prompt, icon, typed, answer, height)| SlotResult { slot, prompt, icon, typed, answer, height })
-        .collect())
+    .await
 }
 
 pub enum AnswerError {

@@ -1,4 +1,4 @@
-// The game world, drawn on one canvas every frame: David's tall backdrop
+// The game world, drawn on one canvas every frame: the tall pixel backdrop
 // (parallax), the tower block by block on its 1x1 platform, the builder on
 // top, the height ruler and landmarks, rarity lines while building, the live
 // "+N" counter and particles. Everything eases, so the camera glides.
@@ -35,7 +35,7 @@ const LANDMARKS: [number, string][] = [
   [210, "the very top"],
 ];
 
-// Backdrop image (David's): drawn at least this many screens tall so the
+// Backdrop image: drawn at least this many screens tall so the
 // climb from the lake to the stars is a real journey.
 const IMG_W = 1536;
 const IMG_H = 2784;
@@ -47,7 +47,7 @@ const ctx = canvas.getContext("2d")!;
 const load = (src: string) => Object.assign(new Image(), { src, decoding: "async" as const });
 const buildImg = load("/sprites/build90.png"); // 2-wide ramps/walls + 3-wide platform
 const sheetImg = load("/sprites/builders.png");
-// David's 7-frame zap strip (normal, strike, shocked, skeleton x2, crackle, singed).
+// 7-frame storm zap strip (normal, strike, shocked, skeleton x2, crackle, singed).
 const zapImg = load("/sprites/zap.png");
 const ZAP = { cw: 227, ch: 368, feet: 362, body: 268 };
 const bgImg = load(

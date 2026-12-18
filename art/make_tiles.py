@@ -78,8 +78,6 @@ def metal():
     # rivets
     for (x,y) in [(3,3),(12,3),(3,12),(12,12)]:
         px[x,y] = dark; px[x-1,y-1] = shine
-    # cross brace
-    pass  # no brace: keeps the shine readable
     return outline(im)
 
 def cap_roof(c1, c2, c3):
