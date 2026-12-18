@@ -1,0 +1,191 @@
+Apple
+Apple/Consumable Item
+Apple/OG
+Banana
+Banana of the Gods
+Banana/Consumable Item
+Banana/OG (Consumable Item)
+Banana/OG (Foraged Item)
+Bandage
+Bandage Bazooka
+Bandage Bazooka/Unreleased
+Bandage/OG
+Birthday Cake!
+Birthday Cake!/OG
+Blinky Fish
+Blitz Boss Carti's Nemesis AR
+Blitz Boss Carti's Revolver
+Blitz Boss Carti's Thunder Shotgun
+Boons
+Boss Sprite
+Bouncy Egg
+Bouncy Egg/Foraged Item
+Cabbage
+Cabbage/Foraged Item
+Caduceus Staff
+Candy
+Candy Corn
+Cheesy Poofs
+Chili Chug Splash
+Chug Cannon
+Chug Jug
+Chug Jug/Chapter 6
+Chug Jug/OG
+Chug Jug/The Simpsons
+Chug Splash
+Chug Splash/OG
+Chug Splash/Spy Games
+Chug Splash/The Simpsons
+Coconut
+Coconut/Consumable Item
+Coconut/OG (Consumable Item)
+Coconut/OG (Foraged Item)
+Consumables (Battle Royale)
+Corn
+Corn/Foraged Item
+Cozy Campfire (Battle Royale)
+Deadpool's Hand Cannons
+Demon Sprite
+Double Trouble
+Duck Sprite
+Exotic Slap Chug Jug
+Exotic SlapBerry Fizz
+Fizz Mist Grenade
+Flopper
+FlowBerry
+FlowBerry Fizz
+FlowBerry Mist Grenade
+Frozen Icecream Cone
+Full List of Items
+Full List of Items/Healing
+Glitched
+Godzilla's Fragment
+Gold Splash
+Golden Apple
+Golden Truffle
+Golden Truffle/Consumable Item
+Goo Splash
+Grim Sprite
+Groot's Bramble Shield
+Guzzle Juice
+Guzzling Icecream Cone
+Heal Egg
+Heal Egg/Foraged Item
+Healing Items
+Hop Drop
+Hop Egg
+Hop Egg/Foraged Item
+Hop Flopper
+Ice Cream
+Ice Machine
+Icecream Cone
+Icecream Cone/Consumable Item
+Infinity Blade
+Infinity Blade/OG
+Insanity Pepper
+Ironmouse Sprite
+Jelly Bean
+Jellyfish
+Juice's Chug Cannon
+Kits
+Klomberry
+Krusty Burger
+Lawless Slap Cannon
+Lawless Slap Jug
+Legacy Bandage
+Legacy Chug Jug
+Legacy Med Kit
+Legacy Shield Potion
+Legacy Shield Potion/OG
+Legacy Small Shield Potion
+Lil'Whip's Special Serve
+Meat
+Med Kit
+Med Kit/OG
+Med-Mist
+Med-Mist Smoke Grenade
+Medallions
+Midas Flopper
+Mira's X-tra Spicy Ramyeon
+Mythic Items
+Nuka-Cola
+Ocean's Bottomless Chug Jug
+Pepper
+Pepper Mint
+Pepper/Consumable Item
+Pepper/OG (Consumable Item)
+Pepper/OG (Foraged Item)
+Pizza Party (Item)
+Pizza Slice
+Pocket FlowBerry Mist Grenade
+Pocket Med-Mist Smoke
+Pocket Spicy IceCream
+Pollo Sprite
+Pulse Pistols
+Quack Snacks
+Reforged Infinity Blade
+Revive Grenade
+Rift Fish
+Scooby Snacks
+Self-Revive Device
+Shadow Flopper
+She-Hulk's Fists
+Shield Fish
+Shield Keg
+Shield Keg/Pocket Item
+Shield Mushroom
+Shield Mushroom/Consumable Item
+Shield Mushroom/OG
+Shield Potion
+Shield Potion/OG
+Shield Potion/Remix
+Sideways Scythe
+Slap Barrel
+Slap Berry
+Slap Juice
+Slap Splash
+Slapperoni Pizza
+Slapperoni Slice
+Slurp Barrel
+Slurp Barrel/The Simpsons
+Slurp Juice (Battle Royale)
+Slurp Juice (Battle Royale)/OG
+Slurp Juice (Battle Royale)/Remix
+Slurp Mushroom
+Slurp Mushroom/Consumable Item
+Slurp Tanker
+Slurp Tanker/The Simpsons
+Slurpfish
+Small Fry
+Small Shield Potion
+Small Shield Potion/OG
+Small Shield Potion/Remix
+Small Slurp Juice
+Snowy Flopper
+Spicy Fish
+Spicy Icecream Cone
+Spicy Slapperoni Slice
+Spicy Taco
+SpicyMist Grenade
+Sprites
+Steamed Ham
+Steamed Hams
+Stink Fish
+Super Slap Splash
+Super Squishee
+SuperCharged Smoke Grenade
+Tent
+Thermal Fish
+Thermal Taffy
+Tomato (???)
+Tomato (Item)/The Simpsons
+Tomato (Item)/Unreleased
+Twin Siphon Shotguns
+Vendetta Flopper
+Venom Symbiote
+Water Sprite
+Water Sprite/Chapter 7
+Waterbending
+Wolverine's Claws
+Zero Point Fish
+Zoey's Bubble Shield

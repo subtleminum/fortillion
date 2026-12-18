@@ -1,0 +1,61 @@
+Air Strike (Battle Royale)/OG
+Ammo Box
+Ammunition
+Apple/OG
+Assault Rifle/OG (High Tier)
+Assault Rifle/OG (Low Tier)
+Banana/OG (Foraged Item)
+Bandage/OG
+Bolt-Action Sniper Rifle/OG
+Boogie Bomb/OG
+Burst SMG/OG
+Bush/OG
+Chug Jug/OG
+Chug Splash/OG
+Coconut/OG (Foraged Item)
+Combat Shotgun/OG
+Cozy Campfire (Battle Royale)
+Damage Trap/OG
+Drum Shotgun/OG
+Flint-Knock Pistol/OG
+Gliders (Item)/OG
+Grenade Launcher/OG
+Grenade/OG (S2)
+Hand Cannon/OG
+Heavy Assault Rifle/OG
+Heavy Sniper Rifle/OG
+Infantry Rifle/OG
+Infinity Blade/OG
+Launch Pad/OG (Trap)
+Med Kit/OG
+Minigun/OG
+Mounted Turret/OG
+Pepper/OG (Foraged Item)
+Pistol/OG
+Port-A-Bunker
+Proximity Grenade Launcher/OG
+Pump Shotgun/OG
+Quadcrasher/OG
+Revolver/OG (S9)
+Rocket Launcher/OG
+Scoped Assault Rifle/OG
+Semi-Auto Sniper Rifle/OG
+Shadow Bomb/OG
+Shield Mushroom/OG
+Shield Potion/OG
+Shockwave Grenade/OG
+Shopping Cart/OG
+Slurp Juice (Battle Royale)/OG
+Small Shield Potion/OG
+Stink Bomb/OG
+Storm Flip/OG
+Storm Scout Sniper Rifle/OG
+Supply Llama
+Suppressed Pistol/OG
+Suppressed Submachine Gun/OG
+Surfboard/OG
+Tactical Assault Rifle/OG
+Tactical Shotgun/OG (High Tier)
+Tactical Shotgun/OG (Low Tier)
+The Baller/OG
+Victory Crown

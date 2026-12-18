@@ -1,0 +1,745 @@
+2020
+Adventure Aerial
+Aerial Acrobat
+Aerial Archer
+Aerial Assault One
+Air Sprite Shade
+Airlift
+Ali-Tech Plasmawings
+Anakin's Jedi Interceptor
+Appa
+Arachno-Jets
+Arcana
+Arcane Energy Glider
+Articulated Blade Wing
+Assault Bomber
+Astroworld Cyclone
+Aurora
+Avengers Quinjet
+Balvin Cruiser
+Banana Bomber
+Base Jumper
+Basilisk
+Bat Glider
+Batglider
+Batman Beyond Wings
+Batman Zero Wing
+Batman's Exo-Glider
+Batso
+Battle Bloom
+Batwing
+Baymax Wings
+Beach Breezer
+Beach Umbrella
+Bear Force One (Glider)
+Beast Brella
+Bedtime Breezer
+Beskar Umbrella
+Big Haul
+Black One X-Wing
+Blade Raven
+Bladey Bird
+Blaze (Glider)
+Blitz 'Brella
+Blue Streak
+Blue Viper
+Boba Fett's Starship
+Bombs Away!
+Bone Patrol
+Boomer
+Boosted Groundsurfer
+Booty Buoy
+Bounty 'Brella
+Brella
+Brite Blimp
+Bubbloon
+Bugsy
+Bullet Rider
+Burning 'Brella
+Burning Beast
+Buzzsaw Breacher
+Cacodemon
+Caged Swiftwing
+Camp Cruiser
+Candy Plane
+Capsule No. 576
+Captain's Glider
+Carbon
+Catwing
+Cazadora
+Celestia
+Centichoro
+Cerberus (Glider)
+Chain Surfer
+Champion Sail Shark
+Chaos
+Chaotic Crawler
+Checker
+Cheer Bolt
+Chemist's Cloudglider
+Cheyenne Dropship
+Chillest Vibe Rider
+Chitauri Chariot
+Chop Dropper
+Choppa (Glider)
+Chrome Cloudcruiser
+Chromebrella
+Chromestruck Fire
+Cinder (Glider)
+Circuit Flier
+CLASSIFIED
+Cliffside Soarer
+Cloud Llama Board
+Cloud Strike
+Coaxial Blue
+Coaxial Copter
+Cold Front
+Coldburn Flier
+Combocopter
+Comet Crasher
+Cometbrella
+Comfy Cats
+Commander's Descent
+Community 'Brella
+Competitor's Skyblades
+Competitor's Time Brella
+Conquest (Glider)
+Convergence
+Coral Cruiser
+Corrupted Tendrils
+Cosmic Voyager
+Covered Crusader
+Cozy Coaster
+Crashbrella
+Crashing Satellite
+Crazy Eight
+Crimson Wish
+Crisp Chopper Dropper
+Crop Duster
+Crossfire
+Crossglider
+Cruiser
+Crypt Cruiser
+Cryptic Coaster
+Crystal Carriage
+Cube Cruiser
+Cuddle Cruiser
+Cuddle Team Sierra
+Cuddly Cloudcruiser
+Cursed Hazeboard
+Custom Cruiser
+Custom Flier
+Cyclone (Glider)
+Daily Flight
+Daily Flight (Built-In)
+Dark Charger
+Dark Cube-rella
+Dark Cube-rella Reloaded
+Dark Engine
+Dark Forerunner
+Dark Glyph
+Dark Symbiote
+Dauntless Dragon
+Dawn's Promise
+Dayflier
+Deadpool Dropper
+Dealer's Deck
+Death Star 'Brella
+Deathstroke Destroyer
+Deep Space Lander
+Delivery Diver
+Diamond Pony
+Dire Flyer
+Dirigible
+Discovery
+Disruptor
+Diverge
+Divine Dragon
+Doom Brella
+Double-Barreled Boom Ballasts
+Downpour
+Downshift
+Draconic Drifter
+Dragacorn
+Dragon Drifter
+Dragon Rider
+Dragonhearted 'Brella
+Driftstream
+Drip Dropper
+Drogon
+Drome Drifter
+Dual Defiant
+Dumpster Flier
+Duo Umbrella
+Eagle's Form
+Echo Jet
+Eclipse Brella
+Ecto-Glider
+Eggar
+Elite Recon
+Elite Servo
+Emergency Raft
+Enchanted Lifebloom
+Engage
+Equalizer
+Equilibrium
+Escapist
+Eternal Driftwood
+Everything's End
+EXO-7 Falcon Wings
+Extra Cheese
+Falcon
+Fame 'Brella
+Fame 'Brella Reloaded
+Fantastic Four Space Craft
+FAR FROM HOME
+Feathered Flyer
+Fennec's Ship
+Field Flyer
+Field Wraith
+Fiery Descent
+Fighter Kite
+Fire Sprite Shade
+First Order Tie Fighter
+First-Strike Infiltration Glider
+Fishy Flier
+Fist of Doom
+Flair Fare
+Flapjack Flyer
+Flappy
+Flappy Flyer
+Flavor Saver Sailor
+Flavor-Dusted Sparklewings
+Flight Risk
+Flip Flyer
+Fluorescent Flier
+Flutterbug
+Flux Flier
+Flying Carp
+Flying Fish
+Flying Saucer
+FNCS Longboard
+Forerunner
+Fortilla Flier
+Fossil Flyer
+Foundational 'Brella
+Founder's Glider
+Founder's Umbrella
+Fox Clan 'Brella
+Fox Drifter
+Frequency Flyer
+Fresh Flyer
+Frieza's Spaceship
+Frostburn
+Frostburn Beast
+Frostmare Chariot
+Frostwing
+Frozen Feathers
+Fuel
+Fusion Coil
+Gaara's Sand Cloud
+Gala Glider
+Gathering Storm
+Get Down!
+Ghost Glider
+Gift 'Copter
+Gingersled
+Gli-Dar 3000
+Glider (Cosmetic)
+Glider (Placeholder)
+Glider (ProxyTest)
+Glider (TestStaticParts)
+Glider Broomstick
+Gliders
+Glidurrr
+Glinthawk
+Globetrotter
+Glorzo Fighter Ship
+Glow Rider
+Glow Wings
+Goalbound
+Goblin Glider
+Godslayer Glideboard
+Golden Eagle Wings
+Golden Look Board
+Golden Vaultwings
+Goo Glider
+Googly
+Gothic Shadesoarer
+Grand Glacier Glider
+Graven's Wings
+Green Eagle
+Green Ghost
+Guardian Shield
+Gum Drop
+Gunglider
+Gunn-brella
+Gunship
+Gwen's Spiderchute
+Hadean Chariot
+Hailstorm Rider
+Half Shell
+Hang Time
+Har-Har-Har!
+Harpoontopus
+Hatchling (Glider)
+Heartspan
+Heartwinder
+Heist Flier
+Helium
+Hex Hut
+High Octane
+High Society Glider
+High Society Ranker
+HK-Aerial
+Holo X-Axe
+Holographic
+Home Run
+Hope's Drone
+Horizon Rider
+Horned Strike
+Hot Ride
+Hot Rod
+Hot Slurp Balloon
+Hunter's Banshee
+Hunter's Skyblade
+Hyper
+Hyperboard
+I.R.I.S. Daydream
+Ice Cream Cruiser
+Icebound Wing
+Icy Eye 'Brella
+Imaginationland Airship
+Impact 'Brella
+Infield Fly
+Inflate-A-Roach
+Intrepid
+Invasion
+IO Field Flyer
+IO Stealth Sail
+Ion
+IShow's Speedboard
+J Balvin Board
+Jack's Ship
+Jack's Sled
+Jake Chute
+Jayne
+Jedi Interceptor
+Jingle Wing
+Jolly Roger
+Joystick Jumper
+Jules' Tech Board
+Jump Jet
+Junk Bucket
+Junker 'Brella
+Junkjet
+K.O. Cruiser
+Kabuto
+Kaisel
+Kal-El's Cape
+Kang and Kodos
+Kata Tech Burstwing
+Kayari Buta
+Kevin 'Brella
+Kiddo's Moto
+King Wings
+King's Parade Horse
+Klassic Kombat Crasher
+Kombat Crasher
+Korra's Air Glider
+Krampus' Little Helper
+Kurama
+Lambda-Class Shuttle
+Lamplight
+Laser Chomp
+Lavawing
+Lazy Man Toilet Seat
+League Balloon
+LeBeau's Bo
+Libre
+Light Cycle
+Lightyear Wings
+Llamacorn Express
+Lockstep
+Lost Meteor
+Lowrider Bike
+Lunar Skyspan
+Luxury Speedboat
+Maggie's Cart-a-copter
+Magic Wings
+Magnetic Steps
+Magnorepulsor Board
+Mainframe
+Mako
+Man O' War
+Manda
+Mandala Disc
+Mark 90 Flight Pack
+Mash
+Mask of Balance
+Master Mix
+Masterpiece Bubble
+Maxx Drop
+Mecha Team Glider
+Meeseeks Manifest
+MEGA-brella
+Megabat
+Megadesk
+Mello Rider
+Meltdown
+Mercy's Valkyrie Wings (Glider)
+Metalmark
+Meteor Skimmer
+Midnight Glidemast
+Mighty Marvel 'Brella
+Millennium Falcon
+Mjolnir's Flight
+Mjolnir's Path
+Mobile Megalodon
+Modern
+Moonbow Breezer
+Moonglide
+Mothra
+Multipoint Edge
+MV-261 Orca
+Naboo Yacht
+Nana-brella
+Nautilus
+Needle Dropper
+Neo Rider
+Neon Man O' War
+Nevermore Wings
+New Classic Plasmaboard
+New Seven 'Brella
+New Seven 'Brella Reloaded
+New World Flyer
+Nexus War Glider
+Nimbus Cloud (Kintoun) (Glider)
+Nite Flight
+Nomad's Drifter
+Nue
+Nunbola
+O.M.E.G.A. Aerial
+O.X.R. 'Brella
+O.X.R. Drifter
+Ohm
+Oktoberfeast
+Ollie
+One Shot
+Oopsy Drones-y
+Orbital Shuttle
+Ornithopter
+OysterKnockUniversal
+Pack Leader (Glider)
+Palm Leaf
+Panda Parade
+Pantheon Ranker
+Paper Parasol
+Paper Plane
+Para-Pluie
+Parasail Purse
+Payload
+Pea-rigibles
+Peelverine Wings
+Peely Surfer
+Peppermint Paraglider
+Perfect Pivot
+Petercopter
+Petunia
+Pickle Chip
+Picnic
+Pig-Gwen Scooter
+Pit Faller
+Pivot
+Pixel Pilot
+Planet Express Ship
+Planetary Probe
+Plunder
+Polysynth Kite
+Poofy Parasail
+Pop Dropper
+Power of Mar-Vell
+Prismatic
+Private Jet
+Propeller Perry
+Protector Kaito
+Psi-Rider
+Psionic Surfer
+Pterodactyl
+Punk Powerglider
+Puppet's Prowl
+Purrfect
+Purrveillance Drone
+Quack Coaster
+Queen in Gold
+Queen's Procession
+Radio Rider
+Raider's Wayfarer
+Rainbow Cloudcruiser
+Rainbow Glider
+Rainbow Glider Elite
+Rainbow Rider
+Ranked O.X.R. 'Brella
+Ranked Safety Inspector 'Brella
+Ranker's Death Star
+Ranker's Doom Brella
+Ranker's Junker 'Brella
+Ranker's O.X.R. 'Brella
+Ranker's Shogun 'Brella
+Ranker's Utopia 'Brella
+Ranker's Vaultbrella
+Raptor (Glider)
+Ratacat Roamer
+Raven Express
+Razor Crest
+Reality Voyager
+Rebel Brella
+Rebel Wookiee Lander
+Red Ribbon Army Aircraft
+Red Robin's Wings
+Redline Scout
+Regal Rocket
+Remix 'Brella
+Remix Ranker
+Renegade Rider
+Rescue Board
+Retaliator
+Revenant Rider
+Rey's Speeder
+Rezzboard (Glider)
+Rhinestone Rider
+Rick's UFO Cruiser
+Rickety Runner
+Rift Rider
+Rivaled Sailer
+Rivalry Master 'Brella
+Roadtrip (Glider)
+Robin Glider
+Rocket Science
+Root Wing
+Rose Rider
+Rotor
+Royale Air
+Royale Dragon
+Royale Rider
+Royale X
+Rush (Glider)
+Rusty Rider
+Safecracker
+Safety Inspector 'Brella
+Sail Shark
+Salvaged Chute
+Sasclash Soarer
+Scarlet Longboard
+Scarlet Strike
+Scribble's Sailer
+Sea Chariot
+Senate Repulsorpod
+Sentinel (Glider)
+Servo
+Seven Glider
+Seven Signet
+Seven Sweeper
+Shadow Puppet
+Shadow Stalker
+Shadow's Bite
+Shenron
+Shimmy Surfer
+Shogun 'Brella
+Shugoki
+Shuri's Skywings
+Silver Surfer's Surfboard
+Sir Glider the Brave
+Sith Infiltrator
+Skeleglider
+Skellefish
+Skelleshark
+Skellon
+Skelly Sailer
+Skerran
+Skiff
+Skull-a-tron
+Sky Prowler
+Sky Ray
+Sky Sail
+Sky Scout
+Sky Serpent
+Sky Serpents
+Sky Shadow
+Sky Stripe
+Sky Trawler
+Skybound Longboard
+Skycarver
+Slider
+Slipstream (Glider)
+Slipstream Surfer
+Snow Sailer
+Snow Squall
+Snowblades
+Snowfall
+Snowflake
+Snowmando Board
+Soaring Cipher
+Soaring Soul-Self
+Solid Strider
+Sovereign Griffin
+Space Pod
+Sparkle Strider
+Sparkling Soarer
+Sparrow
+Spikey Jet
+Spire Fire
+Spirit
+Splashdown
+Split Wing
+Spray Sail
+Squad Sail
+Squad Umbrella
+Stadium Drifter
+Stage Dive
+Star Strider
+Starcross
+Starry Flight
+Stealth
+Stealth Pivot
+Steelwing
+Storm Crash
+Storm Eye
+Storm Sail
+Storm Sigil
+Stormbreaker's Flight
+Stormcloud
+Stratosphere
+Stunt Cycle
+Stuntcopter
+Sugar Crash
+Suit Surfer
+Sully's "New" Seaplane
+Summer Sail Shark
+Sumo Torpedo
+Sundae Glider
+Sunny's Lander
+Sunrise
+Surefire
+Swamp Jet
+Swarm
+Sweaty Sailer
+Sweetener Sailshards
+Swirly Soarer
+Swole Sailer
+Swoonsail
+Sword Soarer
+Symbiotic Sail
+Tactical Sleigh
+Tagged 'Brella
+Tails Lander
+Tailwind Twister
+Targeted
+Tech Turbine
+Terminus
+The Blackbird
+The Devil's Wings
+The Great Scarecrow
+The Imagined Wingspan (Glider)
+The MCG
+The Milano
+The O.G.
+The Olympian
+The Order's Stealthdropper
+The Peerless Parasol
+The Queen's Cloudcarriage
+The Rack-Up
+The Rezzbrella
+The Rocket Wing
+The Soaring Crescent
+The Umbrella
+The Umbrella (Bronze)
+The Umbrella (Gold)
+The Umbrella (Platinum)
+The Umbrella (Silver)
+The Vaultbrella
+Thunder & Lightning
+Thunder Spear Flier (Glider)
+TIE Whisper
+Tie-dye Flyer
+Time Brella
+Timesweeper
+Top Sail
+Touchdown
+Toxic Flash
+Tree Topper
+Treefall
+Triumph
+TSMEU-6 Wheel Bike
+Turbo Spin
+Turtle Blimp
+Tusk
+Umbrella
+Umbrella of the Last Reality
+UNSC Pelican
+Unseen Airdrifter
+Utopia 'Brella
+V-Trigger Vector
+Valentina's Quadjet
+Vanguard Squadron X-wing
+Vanguard Wings
+Venus Flyer
+Viceroy Mark I
+Victory in Flight
+Victory Vaunter
+Vision Board
+Visual's Glider
+Voidblade's Voyager
+Voyager
+Wakandan Skyrider
+War Force Wings
+Warthog
+Wasp
+Wasteland Rider
+Wasteland Speeder
+Wastelander's Revenge
+Water Sprite Shade
+Water Wings
+Web Wrecker
+Web-Chute
+Webrella
+Weeping Crow
+West-Tek Wings
+Wet Paint
+Whale Sailer
+Wheel of Daggers
+Whispering Wind
+White Queen's Drone
+White Squall
+White Tigerzord
+Widowmaker
+Wild Blast
+Wild Streak
+Wind Crawler
+Windbreaker
+Winged Victory (Glider)
+Wings of Madness
+Wings of Myst (Glider)
+Wings of the Storm
+Wings of Valor
+Wingspan
+Winter 'Brella
+Winter Wing
+Winter Wrapper
+Winter's Thorn
+Winter's Wish
+Winterfest Letter
+Wintry Whirligig
+Wolf-Kissed Longboat
+Wolverine Dropper
+Wooly Mammoth
+Wraith Wings (Glider)
+Wrapped and Revved
+WYVERN X77
+X (Umbrella)
+X-34 Landspeeder
+Xile
+Y-Wing
+Zap-Brella
+Zephyr
+Zyg Ray
