@@ -341,7 +341,7 @@ function finish(s: RunState): void {
 
   const squares = s.results.map((r) => (r.answer ? EMOJI[rarityOf(r.height).name] : "🟥")).join("");
   shareText = [
-    `FortKrillion · Day ${s.day_number}`,
+    `Fortillion · Day ${s.day_number}`,
     `🏗️ ${s.total_height} floors${st ? ` · Top ${st.top_pct}%` : ""}`,
     squares,
     location.origin,

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://fortkrillion.vercel.app/sitemap.xml
+Sitemap: https://fortillion.vercel.app/sitemap.xml

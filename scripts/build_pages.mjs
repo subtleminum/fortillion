@@ -1,4 +1,4 @@
-// Writes FortKrillion's plain HTML pages into dist/ after `vite build`:
+// Writes Fortillion's plain HTML pages into dist/ after `vite build`:
 // How to play, About/FAQ, Privacy, and an archive of every finished day
 // (prompts plus their most-picked and rarest answers, from db/prompts/NNN.txt).
 // Only days before today (UTC, at build time) are published, so the live
@@ -7,7 +7,7 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const SITE = "https://fortkrillion.vercel.app";
+const SITE = "https://fortillion.vercel.app";
 const OUT = "dist";
 const AD_CLIENT = process.env.VITE_ADSENSE_CLIENT?.trim() || "ca-pub-7867852228962200";
 const AD_SLOT = process.env.VITE_ADSENSE_SLOT?.trim() || "9294448697";
@@ -94,14 +94,14 @@ function page({ path, title, description, body, ad = false }) {
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${AD_CLIENT}" crossorigin="anonymous"></script>
 </head>
 <body>
-<header class="pg-top"><a class="pg-logo" href="/">FortKrillion</a><nav>${nav}</nav></header>
+<header class="pg-top"><a class="pg-logo" href="/">Fortillion</a><nav>${nav}</nav></header>
 <main class="pg">
 ${body}
 ${ad ? adBlock() : ""}
 </main>
 <footer class="pg-foot">
 <p><a class="pg-play" href="/">Play today's 7 prompts</a></p>
-<p>FortKrillion is a free fan-made game. It is not affiliated with, endorsed, sponsored or approved by Epic Games. Fortnite is a trademark of Epic Games, Inc.</p>
+<p>Fortillion is a free fan-made game. It is not affiliated with, endorsed, sponsored or approved by Epic Games. Fortnite is a trademark of Epic Games, Inc.</p>
 <p>${NAV.slice(1).map(([h, l]) => `<a href="${h}">${l}</a>`).join(" · ")}</p>
 </footer>
 </body>
@@ -127,11 +127,11 @@ const TIERS = [
 // ---------- How to play ----------
 write("how-to-play", page({
   path: "/how-to-play/",
-  title: "How to play FortKrillion: rules, scoring and rarity tiers",
-  description: "FortKrillion rules: 7 Fortnite trivia prompts a day, 25 seconds each. Rarer correct answers build Jonesy's tower higher. Scoring and rarity tiers explained.",
+  title: "How to play Fortillion: rules, scoring and rarity tiers",
+  description: "Fortillion rules: 7 Fortnite trivia prompts a day, 25 seconds each. Rarer correct answers build Jonesy's tower higher. Scoring and rarity tiers explained.",
   ad: true,
-  body: `<h1>How to play FortKrillion</h1>
-<p class="lede">FortKrillion is a daily Fortnite trivia game. Every day there are 7 new prompts, the same for every player in the world. For each one you have 25 seconds to name a correct answer. The twist: you are not rewarded for being right, you are rewarded for being <em>rare</em>. The fewer players who give the same answer as you, the higher Jonesy builds.</p>
+  body: `<h1>How to play Fortillion</h1>
+<p class="lede">Fortillion is a daily Fortnite trivia game. Every day there are 7 new prompts, the same for every player in the world. For each one you have 25 seconds to name a correct answer. The twist: you are not rewarded for being right, you are rewarded for being <em>rare</em>. The fewer players who give the same answer as you, the higher Jonesy builds.</p>
 
 <h2>A round, step by step</h2>
 <ol>
@@ -173,9 +173,9 @@ write("how-to-play", page({
 
 // ---------- About & FAQ ----------
 const faq = [
-  ["Is FortKrillion free?", "Yes. It is free to play in any modern browser on desktop or mobile, with nothing to install. It is supported by ads."],
+  ["Is Fortillion free?", "Yes. It is free to play in any modern browser on desktop or mobile, with nothing to install. It is supported by ads."],
   ["Do I need an account?", "No. You can play straight away. Your progress is linked to an anonymous player ID saved in your browser, not to your name or email."],
-  ["Is it made by Epic Games?", "No. FortKrillion is an independent fan game. It is not affiliated with or endorsed by Epic Games. Fortnite is a trademark of Epic Games, Inc."],
+  ["Is it made by Epic Games?", "No. Fortillion is an independent fan game. It is not affiliated with or endorsed by Epic Games. Fortnite is a trademark of Epic Games, Inc."],
   ["Who writes the prompts?", "Every prompt is written by hand and is about Fortnite: skins, emotes, weapons, locations, items, collabs, live events, bosses, wildlife and more, from Chapter 1 to today."],
   ["Why wasn't my answer accepted?", "It may be missing from the list, or spelled too far from the real name. Answer lists keep growing, and plenty of nicknames are already accepted."],
   ["How is rarity worked out?", "Each day starts from an estimate of how often each answer will come up. As real players answer, their picks take over, so the rarity you see reflects what other players actually said."],
@@ -183,10 +183,10 @@ const faq = [
 ];
 write("about", page({
   path: "/about/",
-  title: "About FortKrillion: a daily Fortnite trivia game",
-  description: "What FortKrillion is, who makes it, and answers to common questions about the daily Fortnite trivia climb.",
-  body: `<h1>About FortKrillion</h1>
-<p class="lede">FortKrillion is a free daily word game for Fortnite fans. Seven prompts a day, 25 seconds each, and the rarest correct answers score the most. Each answer adds floors to a tower of 90s that Jonesy builds up from a little grass island, and at the end of the day you can see how your tower compares with everyone else's.</p>
+  title: "About Fortillion: a daily Fortnite trivia game",
+  description: "What Fortillion is, who makes it, and answers to common questions about the daily Fortnite trivia climb.",
+  body: `<h1>About Fortillion</h1>
+<p class="lede">Fortillion is a free daily word game for Fortnite fans. Seven prompts a day, 25 seconds each, and the rarest correct answers score the most. Each answer adds floors to a tower of 90s that Jonesy builds up from a little grass island, and at the end of the day you can see how your tower compares with everyone else's.</p>
 <p>It is built for people who know their Fortnite: the skins nobody bought, the guns that were vaulted after a week, the POIs from Chapter 1 that only veterans remember. Knowing the obvious answer gets you on the board. Knowing the obscure one gets you to the storm.</p>
 <p>The game is made by a small independent developer. The pixel art backdrop and characters are the game's own artwork.</p>
 <h2>Frequently asked questions</h2>
@@ -198,11 +198,11 @@ ${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("\n")}
 // ---------- Privacy ----------
 write("privacy", page({
   path: "/privacy/",
-  title: "Privacy policy | FortKrillion",
-  description: "What data FortKrillion collects, how cookies and Google ads are used, and your choices.",
+  title: "Privacy policy | Fortillion",
+  description: "What data Fortillion collects, how cookies and Google ads are used, and your choices.",
   body: `<h1>Privacy policy</h1>
 <p>Last updated 16 December 2026.</p>
-<p>This page explains what information FortKrillion ("the game", fortkrillion.vercel.app) collects and how it is used.</p>
+<p>This page explains what information Fortillion ("the game", fortillion.vercel.app) collects and how it is used.</p>
 <h2>What the game stores</h2>
 <ul>
 <li><strong>An anonymous player ID.</strong> A random ID is saved in your browser's local storage so the game can remember today's progress and count your answers towards the daily rarity. It is not linked to your name or email.</li>
@@ -247,8 +247,8 @@ days.forEach((d, idx) => {
   const pager = `<nav class="pager">${older ? `<a href="${dayPath(older)}">← Day ${older.n}</a>` : "<span></span>"}<a href="/archive/">All days</a>${newer ? `<a href="${dayPath(newer)}">Day ${newer.n} →</a>` : "<span></span>"}</nav>`;
   write(dayPath(d).slice(1, -1), page({
     path: dayPath(d),
-    title: `FortKrillion day ${d.n} answers (${longDate(d.date)})`,
-    description: `All 7 FortKrillion prompts for ${longDate(d.date)}, with the most picked answers and the rare deep cuts: ${d.prompts.map((p) => p.text).join("; ")}.`.slice(0, 300),
+    title: `Fortillion day ${d.n} answers (${longDate(d.date)})`,
+    description: `All 7 Fortillion prompts for ${longDate(d.date)}, with the most picked answers and the rare deep cuts: ${d.prompts.map((p) => p.text).join("; ")}.`.slice(0, 300),
     ad: true,
     body: `<h1>Day ${d.n} answers</h1>
 <p class="lede">${longDate(d.date)}. Here are the 7 prompts from day ${d.n}, with the answers we expected most players to give and some of the rarer ones that scored high. Tiers show the expected rarity before the day started; the live game adjusts them from real players' answers.</p>
@@ -259,10 +259,10 @@ ${pager}`,
 
 write("archive", page({
   path: "/archive/",
-  title: "FortKrillion past answers: every daily prompt",
-  description: "Every past FortKrillion daily prompt with its most picked and rarest answers.",
+  title: "Fortillion past answers: every daily prompt",
+  description: "Every past Fortillion daily prompt with its most picked and rarest answers.",
   body: `<h1>Past answers</h1>
-<p class="lede">Every finished FortKrillion day, newest first. Each day lists its 7 prompts with the most picked answers and the deep cuts that built the tallest towers. Today's prompts are added here once the day ends at 00:00 UTC.</p>
+<p class="lede">Every finished Fortillion day, newest first. Each day lists its 7 prompts with the most picked answers and the deep cuts that built the tallest towers. Today's prompts are added here once the day ends at 00:00 UTC.</p>
 ${days.length ? `<ul class="days">${days.map((d) => `<li><a href="${dayPath(d)}"><b>Day ${d.n}</b> · ${longDate(d.date)}</a><span>${d.prompts.map((p) => esc(p.text.replace(/^Name (a|an|the) /i, ""))).join(" · ")}</span></li>`).join("\n")}</ul>` : "<p>No finished days yet.</p>"}`,
 }));
 
