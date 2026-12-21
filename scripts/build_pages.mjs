@@ -31,8 +31,7 @@ const CATEGORY = {
 function parseDay(file) {
   const text = readFileSync(join("db/prompts", file), "utf8");
   const head = text.match(/^# day (\d+) · (\d{4}-\d{2}-\d{2})/m);
-  if (!head) return null;
-  const day = { n: Number(head[1]), date: head[2], prompts: [] };
+  if (!head) throw new Error(`${file}: missing "# day N · YYYY-MM-DD" header`);  const day = { n: Number(head[1]), date: head[2], prompts: [] };
   let cur = null;
   for (const line of text.split("\n")) {
     const p = line.match(/^## ([^|]+)\|([^|]+)\|(.+)$/);
